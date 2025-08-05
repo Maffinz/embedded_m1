@@ -1,1 +1,3 @@
-/* Add Author and Project Details here */
+William Hernandez
+
+Basic Stat Functions
